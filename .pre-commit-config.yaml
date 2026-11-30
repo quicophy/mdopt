@@ -40,7 +40,7 @@ repos:
           exclude: '(^examples|^docs|^mdopt/examples)/.*'
 
   - repo: https://github.com/astral-sh/uv-pre-commit
-    rev: 0.13.9
+    rev: 0.13.10
     hooks:
       # Fails when uv.lock is out of date with pyproject.toml.
       - id: uv-lock
