@@ -49,7 +49,7 @@ dev = [
     "notebook>=7.6.5,<8.0.0",
     "jupyter>=1.0.0,<2",
     "matplotlib>=3.11.1,<4",
-    "pyinstrument>=5.1.1,<6",
+    "pyinstrument>=5.1.4,<6",
 ]
 test = [
     "coverage>=7.17.5,<8.0.0",
